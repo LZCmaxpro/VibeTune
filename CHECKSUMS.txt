@@ -1,0 +1,24 @@
+VibeTune 振动工坊 安装包校验值
+生成时间：2026-12-09
+算法：MD5 / SHA1 / SHA256 / CRC32
+
+---
+VibeTune-v1.2.0.apk          226174 字节（标准版 · 振动与触感调试）
+  MD5    c2dc1d69b59b92112e32a0e426dd69ba
+  SHA1   e0817846a22d0aebca045c3932240b78f68e87d8
+  SHA256 28b5d5b9d22b40dcd139a917915fdda5ecc3f905e69b712698009a7f984f0a07
+  CRC32  B72DF89B
+
+---
+包名 com.lzc.vibetune
+versionName 1.2.0 / versionCode 23
+minSdk 24（Android 7.0）/ targetSdk 34
+签名：debug keystore（SHA-256 指纹固定，见仓库 docs/BUILD.md）
+
+核对方式（Windows PowerShell）：
+  Get-FileHash .\VibeTune-v1.2.0.apk -Algorithm SHA256
+
+核对方式（macOS / Linux）：
+  shasum -a 256 VibeTune-v1.2.0.apk
+
+不一致就不要安装。
